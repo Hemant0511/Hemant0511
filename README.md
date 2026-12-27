@@ -25,6 +25,17 @@ The following projects are in development. This portfolio summarizes my business
 | **Quality Homes** | Agent onboarding, venture listings, customer visits, lead management and sales activity | Property promotions, customer acquisition and lead nurturing campaigns |
 | **Insurance & Finance Analytics** | Financial insights, sales KPIs, customer journeys and reporting | Customer segmentation, retention and cross-selling strategies |
 
+## Global software sales & business consulting
+
+In my enterprise software consulting and sales leadership work, I have supported business development for US and international markets, with a focus on connecting customer needs to software and digital transformation solutions.
+
+- Led outbound sales and go-to-market activities for software solutions across global markets.
+- Developed targeted CXO, founder and enterprise decision-maker email campaigns.
+- Researched startup ecosystems, including accelerator-backed businesses, to identify relevant growth opportunities.
+- Used CRM, LinkedIn Sales Navigator and marketing automation to organize prospecting, pipelines and follow-ups.
+- Worked on customer acquisition efficiency, sales funnel analysis and campaign performance optimization.
+- Connected business requirements with consulting and technology delivery teams.
+
 ## Marketing & go-to-market capabilities
 
 - Google Ads and Meta Ads campaign creation
